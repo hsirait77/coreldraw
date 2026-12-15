@@ -1,0 +1,105 @@
+- What is Photoshop ?
+- The Photoshop Home Screen
+- What's the workspace?
+- The 3 Major Things of Workspace ?
+- How to set up Your Workspace
+- Status Bar 
+- Menu Bar 
+- Options Bar 
+- The OCS of PhotoShop
+- How to open a file 
+- How to create a file 
+- How to save: save/save as/ save a copy 
+- Quick Refresher 
+- Photoshop Tools in Detail 
+- The Move Tool
+- The Brush Tool 
+- The text Tool
+- The Zoom Tool
+- Photoshop panels in Detail 
+- Layers Panel
+- History Panel / Undo & Redo 
+- The canvas
+- Transform
+- Let's Do a fun Project
+- Playwork
+- One Favor
+
+
+Photoshop is program to edit and create images made of pixels 
+pixel is a small box just one colour
+ 
+home screen is a bigger picture of all apps you have, and apps working on 
+
+
+3 Major things of workspace 
+  - Tools
+  - panels 
+  - kanvas 
+  
+to make workspace simple 
+- layers 
+- channels
+- Paths
+- action 
+- history 
+- properties
+
+
+Thumbnail 
+
+status bar 
+
+menu bar 
+
+options bar 
+
+the ocs photoshop 
+open a file -> create a file -> save a file
+
+save, save as , save a copy 
+
+Home Screen -> WorkSpace
+
+3 Major Things Photoshop Tools 
+tools -> panels -> Canvas 
+
+Tools: 
+
+- Move tool -> v
+- Brush Tool -> b
+- Text Tool
+- Zoom Tool ctrl + space
+- ctrl + space left/ritgh/top/bottom to zoom in zoom out\
+- ctrl + 0
+- hold h
+- control to back steps ctrl + z
+- ctrl + shift + z
+- transform -> ctrl + t
+
+- canvas tip for social media 
+
+- Transform in photoshop 
+
+   Note: "Anchor Point" is also called "Reference Point" in Photoshop
+
+
+= Master Layer 
+  - Layer : tranparent a shit of paper one of top of the other 
+    - this shit of paper can contain grahic or adjutment
+    - ctrl + e , to merge selected layers 
+    - ctrl + shift + e to merge all of layer  
+  - layer visibility 
+  - layer zoom feature 
+   - Moving body parts
+     
+
+- the consept of background layer
+- to make it interact layers - > blending mode 
+- opacity shortcut 
+- fill 
+- basic function adjusment layer 
+- basic function smart filter 
+- basic function delete layer 
+
+ 

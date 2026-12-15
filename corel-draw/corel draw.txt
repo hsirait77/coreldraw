@@ -1,0 +1,95 @@
+- Membuat Objeck(Shape) sederhana, menyeleksi, merubah ukuran, Memiringkan Objek (skew), Membalikan Objek(mirror)
+- zoom in, zoom out, Panning 
+# pertemuan 4 
+  - Menyusun posisi object 
+# pertemuan 5
+   - Melakukan perataan Objek ( ALIGN)
+   
+# Pertemuan #7 fungsi shapping 
+    - weld 
+    - trim 
+    - intersect 
+- Hello World
+
+
+
+
+
+Sebaiknya gunakan 1 hingga 2 jenis font (maksimal 2) dalam satu kartu nama agar tata letak tetap rapi, konsisten, dan mudah dibaca.
+
+Panduan Ukuran & Jenis Font Kartu Nama
+
+1. Jumlah font: Gunakan 1 jenis font untuk tampilan minimalis (cukup mainkan ketebalan/weight dan ukuran), 
+atau padukan 2 jenis font (misalnya serif untuk nama/merek dan sans serif untuk informasi kontak).
+
+2. Nama dan nama perusahaan: 10–16 pt agar paling menonjol.
+
+3. Kontak (telepon, email, situs web, alamat): Minimal 8 pt (hindari ukuran di bawah 7 pt agar tetap jelas saat dicetak).
+
+4. Pilihan font aman: Sans serif bersih seperti Helvetica/Helvetica Neue, Arial, Roboto, Montserrat, 
+atau Lato, serta serif klasik seperti EB Garamond atau Libre Baskerville
+
+
+
+
+
+Pada dasarnya, semua jenis file icon—baik berbasis vektor (SVG, CDR, EPS) maupun bitmap (PNG, JPG)—bisa 
+diganti warnanya di CorelDRAW, 
+tetapi cara dan tingkat fleksibilitasnya berbeda tergantung format file-nya.
+
+
+Jenis File Icon dan Cara Ganti Warnanya
+
+
+Icon Vektor (CDR, SVG, EPS, AI): Paling mudah diedit karena tersusun dari kurva dan node. 
+Klik bagian icon dengan Pick Tool, lalu klik kiri pada Color Palette untuk mengubah warna isi (fill) 
+atau klik kanan untuk mengubah warna garis tepi (outline). 
+Jika icon masih menyatu (group), tekan Ctrl + U (Ungroup) terlebih dahulu.
+
+
+Icon Bitmap (PNG, JPG): Gambar berbasis piksel tidak bisa langsung diwarnai lewat klik palet biasa. Gunakan fitur 
+Replace Colors (di menu Effects > Adjust > Replace Colors atau tab FX pada panel Properties), 
+ambil warna lama dengan Eyedropper, lalu pilih warna baru
+
+
+Icon satu warna (monokrom): Paling cepat diubah memakai Replace Colors atau penyesuaian warna tunggal
+
+• Icon bergradasi atau banyak detail: Lebih rapi jika menggunakan file vektor atau 
+menjiplak (trace) icon bitmap menjadi vektor agar tepinya tetap tajam dan tidak pecah.
+
+
+
+• Latar belakang transparan: Pastikan icon PNG memiliki latar transparan agar 
+perubahan warna tidak ikut memengaruhi area kosong di sekitarnya.
+
+
+
+
+
+
+Jenis huruf serif memiliki kait atau garis kecil di ujung goresan huruf, 
+sedangkan sans serif tidak memiliki kait tersebut sehingga tampil lebih bersih dan sederhana
+
+
+
+
+Jenis Serif (Berkait)
+
+• Bentuk visual: Memiliki ekor, sirip, atau garis kecil ("kaki") di ujung setiap goresan huruf.
+• Kesan dan karakter: Klasik, formal, elegan, mapan, dan tepercaya.
+• Sub-kategori umum: Old Style (seperti Garamond, Caslon), Transitional (seperti Baskerville), Modern (seperti Bodoni, Didot), dan Slab Serif (seperti Rockwell, Clarendon).
+• Contoh populer: Times New Roman, Georgia, Garamond.
+• Penggunaan umum: Buku cetak, surat kabar, majalah, dan identitas merek klasik atau mewah
+
+
+
+
+
+Jenis Sans Serif (Tanpa Kait)
+
+• Bentuk visual: Polos tanpa garis atau kait tambahan di ujung goresan ("sans" berarti tanpa dalam bahasa Prancis).
+• Kesan dan karakter: Modern, minimalis, bersih, lugas, dan mudah dibaca di layar digital.
+• Sub-kategori umum: Grotesque (seperti Helvetica, Akzidenz-Grotesk), Geometric (seperti Futura, Avenir), dan Humanist (seperti Gill Sans, Myriad).
+• Contoh populer: Arial, Helvetica, Poppins, Futura.
+• Penggunaan umum: Antarmuka aplikasi/situs web (UI), layar ponsel, infografis, dan desain modern
+
