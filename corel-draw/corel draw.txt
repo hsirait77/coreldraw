@@ -11,7 +11,11 @@
     - intersect 
 - Hello World
 
-
+- transformation 
+   - position 
+   - rotate 
+   - mirron
+- menggunakan transparansi tool 
 
 
 
@@ -92,4 +96,9 @@ Jenis Sans Serif (Tanpa Kait)
 • Sub-kategori umum: Grotesque (seperti Helvetica, Akzidenz-Grotesk), Geometric (seperti Futura, Avenir), dan Humanist (seperti Gill Sans, Myriad).
 • Contoh populer: Arial, Helvetica, Poppins, Futura.
 • Penggunaan umum: Antarmuka aplikasi/situs web (UI), layar ponsel, infografis, dan desain modern
+
+
+
+
+
 
